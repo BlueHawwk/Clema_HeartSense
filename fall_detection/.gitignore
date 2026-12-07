@@ -1,0 +1,7 @@
+# datasets and raw recordings stay out of git
+data/*
+!data/.gitkeep
+__pycache__/
+*.log
+scg_data_*.csv
+kfall_events.csv

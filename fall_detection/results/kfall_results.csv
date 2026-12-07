@@ -1,0 +1,6 @@
+config,L1 sens %,L1 spec %,L1 FP,L2 sens %,L2 spec %,L2 FP
+"impact>1.8 g, free-fall optional",97.4,98.1,52,80.6,99.9,3
+"impact>2.2 g, free-fall optional",98.6,99.3,19,81.3,100.0,1
+"impact>2.5 g, free-fall optional",98.1,99.8,5,80.3,100.0,0
+"impact>3.0 g, free-fall optional",95.5,100.0,1,77.3,100.0,0
+"impact>2.5 g, free-fall required",91.2,99.9,3,75.1,100.0,0
