@@ -1,0 +1,38 @@
+[
+ {
+  "held_out": "S01",
+  "cfg": 33,
+  "win": 10,
+  "params": "{\"rep\": \"acf\", \"axes\": [\"z\"], \"emission\": \"exp\", \"sig_rest\": 1.5, \"sig_move\": 3.0, \"mix\": 0.01, \"prior\": [90, 30], \"w2\": 0.5, \"wh\": 0.3, \"cad_pen\": 0.7, \"cad_tol\": 0.1, \"beta\": 1.0, \"bands\": [2, 3]}"
+ },
+ {
+  "held_out": "S02",
+  "cfg": 25,
+  "win": 10,
+  "params": "{\"rep\": \"acf\", \"axes\": [\"z\"], \"emission\": \"exp\", \"sig_rest\": 1.5, \"sig_move\": 3.0, \"mix\": 0.01, \"prior\": [90, 30], \"w2\": 0.5, \"wh\": 0.3, \"cad_pen\": 0.5, \"cad_tol\": 0.1, \"beta\": 1.0, \"bands\": [2, 3]}"
+ },
+ {
+  "held_out": "S03",
+  "cfg": 25,
+  "win": 10,
+  "params": "{\"rep\": \"acf\", \"axes\": [\"z\"], \"emission\": \"exp\", \"sig_rest\": 1.5, \"sig_move\": 3.0, \"mix\": 0.01, \"prior\": [90, 30], \"w2\": 0.5, \"wh\": 0.3, \"cad_pen\": 0.5, \"cad_tol\": 0.1, \"beta\": 1.0, \"bands\": [2, 3]}"
+ },
+ {
+  "held_out": "S04",
+  "cfg": 33,
+  "win": 10,
+  "params": "{\"rep\": \"acf\", \"axes\": [\"z\"], \"emission\": \"exp\", \"sig_rest\": 1.5, \"sig_move\": 3.0, \"mix\": 0.01, \"prior\": [90, 30], \"w2\": 0.5, \"wh\": 0.3, \"cad_pen\": 0.7, \"cad_tol\": 0.1, \"beta\": 1.0, \"bands\": [2, 3]}"
+ },
+ {
+  "held_out": "S06",
+  "cfg": 33,
+  "win": 10,
+  "params": "{\"rep\": \"acf\", \"axes\": [\"z\"], \"emission\": \"exp\", \"sig_rest\": 1.5, \"sig_move\": 3.0, \"mix\": 0.01, \"prior\": [90, 30], \"w2\": 0.5, \"wh\": 0.3, \"cad_pen\": 0.7, \"cad_tol\": 0.1, \"beta\": 1.0, \"bands\": [2, 3]}"
+ },
+ {
+  "held_out": "S07",
+  "cfg": 41,
+  "win": 10,
+  "params": "{\"rep\": \"acf\", \"axes\": [\"z\"], \"emission\": \"exp\", \"sig_rest\": 1.5, \"sig_move\": 3.0, \"mix\": 0.01, \"prior\": [90, 30], \"w2\": 0.5, \"wh\": 0.3, \"cad_pen\": 1.0, \"cad_tol\": 0.1, \"beta\": 1.0, \"bands\": [2, 3]}"
+ }
+]

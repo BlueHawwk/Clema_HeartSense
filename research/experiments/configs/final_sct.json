@@ -1,0 +1,8 @@
+{
+ "name": "SCT-ACF v1",
+ "chosen_by": "E08 nested LOSO on DEV: cfg 33 selected in 3/6 folds (S01,S04,S06); frozen 2026-12-04 before any TEST access",
+ "win_s": 10,
+ "params": {"rep": "acf", "bands": [2, 3], "axes": ["z"], "sensors": [0, 1, 2, 3], "emission": "exp", "beta": 1.0,
+            "sig_rest": 1.5, "sig_move": 3.0, "mix": 0.01, "prior": [90, 30], "w2": 0.5, "wh": 0.3,
+            "cad_pen": 0.7, "cad_tol": 0.1, "cad_mult": [0.5, 1.0, 2.0], "cad_mot": 0.3, "mode": "forward"}
+}

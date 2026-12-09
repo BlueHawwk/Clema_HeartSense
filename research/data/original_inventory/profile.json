@@ -1,0 +1,1277 @@
+[
+ {
+  "file": "data\\raw\\barkin_high_bpm_with_polar_and_filter\\barkin_high_bpm_with_polar_and_filter.csv",
+  "size_bytes": 29816025,
+  "sha256": "835b789add062b35efc530a97d97e2709c7b11d4d3b82b122614defd4a15296a",
+  "columns": [
+   "t_us",
+   "sec",
+   "c1x",
+   "c1y",
+   "c1z",
+   "c2x",
+   "c2y",
+   "c2z",
+   "dx",
+   "dy",
+   "dz",
+   "bx",
+   "by",
+   "bz",
+   "label",
+   "polar_bpm",
+   "filter_hr_scg3",
+   "filter_hr_scg4"
+  ],
+  "rows": 242068,
+  "t_us_first": 203284000.0,
+  "t_us_last": 687484000.0,
+  "duration_s_from_t_us": 484.2,
+  "dt_ms_top": {
+   "2.0": 242050,
+   "4.0": 8,
+   "6.0": 6,
+   "8.0": 2,
+   "16.0": 1
+  },
+  "n_nonmonotonic": 0,
+  "gaps_gt_10ms": 1,
+  "gap_total_s": 0.016,
+  "largest_gap_s": 0.016,
+  "effective_fs_hz": 499.93184634448573,
+  "sensors": {
+   "chest1": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 9.972788548014547,
+    "std_per_axis": [
+     1.1573615111267392,
+     1.3550537979078974,
+     1.3904327559525278
+    ]
+   },
+   "chest2": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.06705945437403,
+    "std_per_axis": [
+     1.0696620423305216,
+     1.3835595890173165,
+     1.3809286432074324
+    ]
+   },
+   "device": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.089301869340268,
+    "std_per_axis": [
+     1.0920116569834566,
+     1.362514935629211,
+     1.380849461407386
+    ]
+   },
+   "back": {
+    "nan_rows": 0,
+    "all_zero_rows": 2354,
+    "all_zero_frac": 0.0097245402118413,
+    "zero_runs": 131,
+    "longest_zero_run_s": 0.228,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 9.982424747817541,
+    "std_per_axis": [
+     1.146041892318376,
+     1.256001106462301,
+     1.326781555836054
+    ]
+   }
+  },
+  "gyro_columns": [],
+  "labels_seconds": {
+   "none": 484.1
+  },
+  "label_segments": [
+   [
+    "none",
+    484.1
+   ]
+  ],
+  "polar_nonnull_frac": 1.0,
+  "polar_first_valid_s": 0.0,
+  "polar_min": 123.0,
+  "polar_max": 167.0,
+  "polar_mean": 139.18919064064642,
+  "polar_is_integer": true,
+  "polar_value_changes": 272,
+  "polar_change_interval_s": {
+   "median": 1.002,
+   "p10": 0.498,
+   "p90": 3.002,
+   "max": 19.002
+  },
+  "polar_abs_step_bpm_median": 1.0,
+  "filter_hr_scg3_nonnull_frac": 0.9790637341573443,
+  "filter_hr_scg4_nonnull_frac": 0.9790637341573443
+ },
+ {
+  "file": "data\\raw\\fast_walking_high_bpm\\fast_walking_high_bpm.csv",
+  "size_bytes": 45663875,
+  "sha256": "d117ff352a9fb0316924668e77dd08198cd07c791d0e99ad6c86b995d48cc2f2",
+  "columns": [
+   "recording",
+   "t_us",
+   "sec",
+   "c1x",
+   "c1y",
+   "c1z",
+   "c2x",
+   "c2y",
+   "c2z",
+   "dx",
+   "dy",
+   "dz",
+   "bx",
+   "by",
+   "bz",
+   "label",
+   "polar_bpm"
+  ],
+  "rows": 351736,
+  "t_us_first": 365698000.0,
+  "t_us_last": 1159386000.0,
+  "duration_s_from_t_us": 793.688,
+  "dt_ms_top": {
+   "2.0": 351653,
+   "6.0": 35,
+   "8.0": 19,
+   "4.0": 14,
+   "10.0": 9,
+   "12.0": 3
+  },
+  "n_nonmonotonic": 0,
+  "gaps_gt_10ms": 5,
+  "gap_total_s": 89.874,
+  "largest_gap_s": 89.824,
+  "effective_fs_hz": 443.1653244095917,
+  "sensors": {
+   "chest1": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 9.979312907404601,
+    "std_per_axis": [
+     0.9439586071008189,
+     1.857485733025614,
+     0.9397005569572312
+    ]
+   },
+   "chest2": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.144762205288478,
+    "std_per_axis": [
+     1.0062693034321286,
+     1.9181231551183215,
+     0.9875817772191405
+    ]
+   },
+   "device": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.118932590505787,
+    "std_per_axis": [
+     1.1777961306114328,
+     1.9102028231704515,
+     0.9606093826083352
+    ]
+   },
+   "back": {
+    "nan_rows": 0,
+    "all_zero_rows": 54264,
+    "all_zero_frac": 0.15427479700684604,
+    "zero_runs": 1000,
+    "longest_zero_run_s": 2.206,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 9.8111047126694,
+    "std_per_axis": [
+     0.9225390173462148,
+     1.5683111115147337,
+     0.8560773762612368
+    ]
+   }
+  },
+  "gyro_columns": [],
+  "labels_seconds": {
+   "none": 395.4,
+   "stand_sit": 240.1,
+   "marching": 67.9
+  },
+  "label_segments": [
+   [
+    "none",
+    395.4
+   ],
+   [
+    "marching",
+    67.9
+   ],
+   [
+    "stand_sit",
+    240.1
+   ]
+  ],
+  "recording_values": {
+   "FAST-WALKING": 211075,
+   "FAST-WALKING_HIGH-BPM": 140661
+  },
+  "polar_nonnull_frac": 0.9994569790979598,
+  "polar_first_valid_s": 0.0,
+  "polar_min": 107.0,
+  "polar_max": 165.0,
+  "polar_mean": 141.19609438336485,
+  "polar_is_integer": true,
+  "polar_value_changes": 464,
+  "polar_change_interval_s": {
+   "median": 1.0,
+   "p10": 0.498,
+   "p90": 3.002,
+   "max": 8.002
+  },
+  "polar_abs_step_bpm_median": 1.0
+ },
+ {
+  "file": "data\\raw\\marching_low_filters\\marching_low_bpm_with_polar_and_filter.csv",
+  "size_bytes": 38195529,
+  "sha256": "0244d93a65a4b984c702bc498585b6614c01034f59e27dc0a4b0178e254e6616",
+  "columns": [
+   "t_us",
+   "sec",
+   "c1x",
+   "c1y",
+   "c1z",
+   "c2x",
+   "c2y",
+   "c2z",
+   "dx",
+   "dy",
+   "dz",
+   "bx",
+   "by",
+   "bz",
+   "label",
+   "polar_bpm"
+  ],
+  "rows": 362386,
+  "t_us_first": 1691650000.0,
+  "t_us_last": 2416976000.0,
+  "duration_s_from_t_us": 725.326,
+  "dt_ms_top": {
+   "2.0": 362276,
+   "6.0": 51,
+   "8.0": 24,
+   "4.0": 16,
+   "10.0": 10,
+   "12.0": 5
+  },
+  "n_nonmonotonic": 0,
+  "gaps_gt_10ms": 8,
+  "gap_total_s": 0.112,
+  "largest_gap_s": 0.02,
+  "effective_fs_hz": 499.61672406614406,
+  "sensors": {
+   "chest1": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 14,
+    "mean_norm_ms2": 10.016326093358153,
+    "std_per_axis": [
+     1.1742316159697872,
+     2.2973098581411926,
+     1.1882738895228613
+    ]
+   },
+   "chest2": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 46,
+    "mean_norm_ms2": 10.169446078388424,
+    "std_per_axis": [
+     1.1626164075511354,
+     2.401588401708351,
+     1.0916298776746773
+    ]
+   },
+   "device": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 41,
+    "mean_norm_ms2": 10.157256630416267,
+    "std_per_axis": [
+     1.3427696975224437,
+     2.386997374109533,
+     1.0618322979618195
+    ]
+   },
+   "back": {
+    "nan_rows": 0,
+    "all_zero_rows": 66759,
+    "all_zero_frac": 0.18422069285237289,
+    "zero_runs": 1405,
+    "longest_zero_run_s": 1.774,
+    "clipped_rows": 514,
+    "mean_norm_ms2": 9.998092013675764,
+    "std_per_axis": [
+     1.2452893830160667,
+     2.2831646693154806,
+     1.0186013456729466
+    ]
+   }
+  },
+  "gyro_columns": [],
+  "labels_seconds": {
+   "none": 724.8
+  },
+  "label_segments": [
+   [
+    "none",
+    724.8
+   ]
+  ],
+  "polar_nonnull_frac": 1.0,
+  "polar_first_valid_s": 0.0,
+  "polar_min": 93.0,
+  "polar_max": 132.0,
+  "polar_mean": 120.20431804760669,
+  "polar_is_integer": true,
+  "polar_value_changes": 672,
+  "polar_change_interval_s": {
+   "median": 0.752,
+   "p10": 0.334,
+   "p90": 2.002,
+   "max": 6.996
+  },
+  "polar_abs_step_bpm_median": 1.0
+ },
+ {
+  "file": "data\\raw\\moving_with-polar_higher_bpm\\moving_with-polar_higher_bpm.csv",
+  "size_bytes": 41357965,
+  "sha256": "64c5676645ed4b1f0ac1ae381c15dc265984ce81147597213d8b6c3cf502698e",
+  "columns": [
+   "t_us",
+   "sec",
+   "c1x",
+   "c1y",
+   "c1z",
+   "c2x",
+   "c2y",
+   "c2z",
+   "dx",
+   "dy",
+   "dz",
+   "bx",
+   "by",
+   "bz",
+   "label",
+   "polar_bpm"
+  ],
+  "rows": 373420,
+  "t_us_first": 60740000.0,
+  "t_us_last": 921180000.0,
+  "duration_s_from_t_us": 860.44,
+  "dt_ms_top": {
+   "2.0": 373293,
+   "6.0": 54,
+   "4.0": 31,
+   "8.0": 26,
+   "10.0": 8,
+   "14.0": 3
+  },
+  "n_nonmonotonic": 1,
+  "gaps_gt_10ms": 6,
+  "gap_total_s": 114.654,
+  "largest_gap_s": 114.588,
+  "effective_fs_hz": 433.9861001348147,
+  "sensors": {
+   "chest1": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 3,
+    "mean_norm_ms2": 9.97012097321815,
+    "std_per_axis": [
+     1.224591218259065,
+     1.5196009428231008,
+     2.1005315564336065
+    ]
+   },
+   "chest2": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.106070194912833,
+    "std_per_axis": [
+     1.2629101058781587,
+     1.7341511851596847,
+     1.9355898941220202
+    ]
+   },
+   "device": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.080533709047938,
+    "std_per_axis": [
+     1.3644567578904494,
+     1.6976567926694823,
+     1.9190470952293897
+    ]
+   },
+   "back": {
+    "nan_rows": 1,
+    "all_zero_rows": 811,
+    "all_zero_frac": 0.002171817256708264,
+    "zero_runs": 34,
+    "longest_zero_run_s": 0.496,
+    "clipped_rows": 6,
+    "mean_norm_ms2": 9.975547520670682,
+    "std_per_axis": [
+     0.9768819420592934,
+     1.579153310316749,
+     2.147006963851264
+    ]
+   }
+  },
+  "gyro_columns": [],
+  "labels_seconds": {
+   "marching": 689.2,
+   "none": 57.7
+  },
+  "label_segments": [
+   [
+    "none",
+    57.7
+   ],
+   [
+    "marching",
+    689.2
+   ],
+   [
+    "nan",
+    0.0
+   ]
+  ],
+  "polar_nonnull_frac": 0.9999973220502384,
+  "polar_first_valid_s": 0.0,
+  "polar_min": 91.0,
+  "polar_max": 165.0,
+  "polar_mean": 120.35438475278441,
+  "polar_is_integer": true,
+  "polar_value_changes": 675,
+  "polar_change_interval_s": {
+   "median": 0.748,
+   "p10": 0.332,
+   "p90": 2.002,
+   "max": 11.002
+  },
+  "polar_abs_step_bpm_median": 1.0
+ },
+ {
+  "file": "data\\raw\\sitting\\sitting.csv",
+  "size_bytes": 73161900,
+  "sha256": "8d1938508ee1617ec40e71e72a8f63ddfde9a7697ff1c3fd7b42796ebdb845fb",
+  "columns": [
+   "t_us",
+   "c1x",
+   "c1y",
+   "c1z",
+   "c2x",
+   "c2y",
+   "c2z",
+   "dx",
+   "dy",
+   "dz",
+   "bx",
+   "by",
+   "bz",
+   "label",
+   "polar_bpm",
+   "pc_time"
+  ],
+  "rows": 654717,
+  "t_us_first": 328636000.0,
+  "t_us_last": 1638118000.0,
+  "duration_s_from_t_us": 1309.482,
+  "dt_ms_top": {
+   "2.0": 654707,
+   "6.0": 4,
+   "4.0": 2,
+   "8.0": 2,
+   "20.0": 1
+  },
+  "n_nonmonotonic": 0,
+  "gaps_gt_10ms": 1,
+  "gap_total_s": 0.02,
+  "largest_gap_s": 0.02,
+  "effective_fs_hz": 499.980908481369,
+  "pc_time_span_s": 1309.4593000411987,
+  "pc_minus_esp_drift_s": -0.022699958801240427,
+  "sensors": {
+   "chest1": {
+    "nan_rows": 0,
+    "all_zero_rows": 4,
+    "all_zero_frac": 6.109509910388763e-06,
+    "zero_runs": 4,
+    "longest_zero_run_s": 0.002,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 9.882139125256108,
+    "std_per_axis": [
+     0.6386996515284364,
+     0.7374789427527477,
+     1.1080292588443243
+    ]
+   },
+   "chest2": {
+    "nan_rows": 0,
+    "all_zero_rows": 4,
+    "all_zero_frac": 6.109509910388763e-06,
+    "zero_runs": 4,
+    "longest_zero_run_s": 0.002,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.086012398308768,
+    "std_per_axis": [
+     0.6215046452259213,
+     0.33587431156769787,
+     1.4295682730982706
+    ]
+   },
+   "device": {
+    "nan_rows": 0,
+    "all_zero_rows": 4,
+    "all_zero_frac": 6.109509910388763e-06,
+    "zero_runs": 4,
+    "longest_zero_run_s": 0.002,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 9.959336409294245,
+    "std_per_axis": [
+     0.6277200495246289,
+     0.42754086984645434,
+     1.3776810981375787
+    ]
+   },
+   "back": {
+    "nan_rows": 0,
+    "all_zero_rows": 41921,
+    "all_zero_frac": 0.06402919123835184,
+    "zero_runs": 470,
+    "longest_zero_run_s": 13.278,
+    "clipped_rows": 15,
+    "mean_norm_ms2": 9.849521944332238,
+    "std_per_axis": [
+     0.9326895672155184,
+     0.2519976804078895,
+     1.614712064537048
+    ]
+   }
+  },
+  "gyro_columns": [],
+  "labels_seconds": {
+   "none": 1309.4
+  },
+  "label_segments": [
+   [
+    "none",
+    1309.4
+   ]
+  ],
+  "polar_nonnull_frac": 0.9508108083339825,
+  "polar_first_valid_s": 64.41,
+  "polar_min": 71.0,
+  "polar_max": 103.0,
+  "polar_mean": 83.8072984938443,
+  "polar_is_integer": true,
+  "polar_value_changes": 630,
+  "polar_change_interval_s": {
+   "median": 1.03,
+   "p10": 0.972,
+   "p90": 3.9884,
+   "max": 12.004
+  },
+  "polar_abs_step_bpm_median": 1.0
+ },
+ {
+  "file": "data\\raw\\standing\\standing.csv",
+  "size_bytes": 57044781,
+  "sha256": "50324db1d97673c37a9c005ceff5d5ffd3336f6c4638ce1e3a39bf7bd86a6340",
+  "columns": [
+   "t_us",
+   "c1x",
+   "c1y",
+   "c1z",
+   "c2x",
+   "c2y",
+   "c2z",
+   "dx",
+   "dy",
+   "dz",
+   "bx",
+   "by",
+   "bz",
+   "label",
+   "polar_bpm",
+   "pc_time"
+  ],
+  "rows": 507409,
+  "t_us_first": 1743348000.0,
+  "t_us_last": 2758180000.0,
+  "duration_s_from_t_us": 1014.832,
+  "dt_ms_top": {
+   "2.0": 507405,
+   "8.0": 2,
+   "6.0": 1
+  },
+  "n_nonmonotonic": 0,
+  "gaps_gt_10ms": 0,
+  "gap_total_s": 0.0,
+  "largest_gap_s": 0.008,
+  "effective_fs_hz": 499.99211692181564,
+  "pc_time_span_s": 1014.790500164032,
+  "pc_minus_esp_drift_s": -0.04149983596801121,
+  "sensors": {
+   "chest1": {
+    "nan_rows": 0,
+    "all_zero_rows": 3858,
+    "all_zero_frac": 0.007603333799755227,
+    "zero_runs": 7,
+    "longest_zero_run_s": 7.704,
+    "clipped_rows": 1,
+    "mean_norm_ms2": 9.909879765214388,
+    "std_per_axis": [
+     0.8394795957344818,
+     0.309818751644017,
+     0.6376655688471053
+    ]
+   },
+   "chest2": {
+    "nan_rows": 0,
+    "all_zero_rows": 5,
+    "all_zero_frac": 9.853983669978263e-06,
+    "zero_runs": 5,
+    "longest_zero_run_s": 0.002,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.047689408865145,
+    "std_per_axis": [
+     0.8404427377406312,
+     0.2513398836290405,
+     0.7176016394651784
+    ]
+   },
+   "device": {
+    "nan_rows": 0,
+    "all_zero_rows": 5,
+    "all_zero_frac": 9.853983669978263e-06,
+    "zero_runs": 5,
+    "longest_zero_run_s": 0.002,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.012493154935973,
+    "std_per_axis": [
+     0.8731751720159815,
+     0.252220559757033,
+     0.700369921206527
+    ]
+   },
+   "back": {
+    "nan_rows": 0,
+    "all_zero_rows": 450075,
+    "all_zero_frac": 0.8870063400530933,
+    "zero_runs": 70,
+    "longest_zero_run_s": 891.67,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 9.914854919238488,
+    "std_per_axis": [
+     0.8863699628904971,
+     0.36642602185725315,
+     0.7638298305066459
+    ]
+   }
+  },
+  "gyro_columns": [],
+  "labels_seconds": {
+   "none": 1014.8
+  },
+  "label_segments": [
+   [
+    "none",
+    1014.8
+   ]
+  ],
+  "polar_nonnull_frac": 0.980467433569369,
+  "polar_first_valid_s": 19.822,
+  "polar_min": 71.0,
+  "polar_max": 110.0,
+  "polar_mean": 90.30748465320464,
+  "polar_is_integer": true,
+  "polar_value_changes": 625,
+  "polar_change_interval_s": {
+   "median": 1.03,
+   "p10": 0.978,
+   "p90": 2.9914,
+   "max": 9.004
+  },
+  "polar_abs_step_bpm_median": 1.0
+ },
+ {
+  "file": "data\\raw\\walking+marching_with_polar\\walking+marching_with_polar.csv",
+  "size_bytes": 58659017,
+  "sha256": "e67c68ef6b07a09ede307fb52a71cd4ceface8b34e55f72c94e22dbd1c56ee1e",
+  "columns": [
+   "t_us",
+   "sec",
+   "c1x",
+   "c1y",
+   "c1z",
+   "c2x",
+   "c2y",
+   "c2z",
+   "dx",
+   "dy",
+   "dz",
+   "bx",
+   "by",
+   "bz",
+   "c1gx",
+   "c1gy",
+   "c1gz",
+   "c2gx",
+   "c2gy",
+   "c2gz",
+   "dgx",
+   "dgy",
+   "dgz",
+   "bgx",
+   "bgy",
+   "bgz",
+   "label",
+   "polar_bpm"
+  ],
+  "rows": 327396,
+  "t_us_first": 195672000.0,
+  "t_us_last": 859654000.0,
+  "duration_s_from_t_us": 663.982,
+  "dt_ms_top": {
+   "2.0": 323503,
+   "4.0": 3470,
+   "6.0": 267,
+   "8.0": 80,
+   "10.0": 44,
+   "12.0": 18
+  },
+  "n_nonmonotonic": 0,
+  "gaps_gt_10ms": 31,
+  "gap_total_s": 0.414,
+  "largest_gap_s": 0.02,
+  "effective_fs_hz": 493.0781256118389,
+  "sensors": {
+   "chest1": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 1,
+    "mean_norm_ms2": 9.965608667551349,
+    "std_per_axis": [
+     0.7311380099771796,
+     1.2485193752127415,
+     0.8456156096524264
+    ]
+   },
+   "chest2": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 1,
+    "mean_norm_ms2": 10.084123335249295,
+    "std_per_axis": [
+     0.7733128319828163,
+     1.2883610782539188,
+     0.8319897686738544
+    ]
+   },
+   "device": {
+    "nan_rows": 0,
+    "all_zero_rows": 0,
+    "all_zero_frac": 0.0,
+    "zero_runs": 0,
+    "longest_zero_run_s": 0.0,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.054380636268233,
+    "std_per_axis": [
+     0.8512033156006222,
+     1.2833013688370627,
+     0.8077377703938495
+    ]
+   },
+   "back": {
+    "nan_rows": 0,
+    "all_zero_rows": 3175,
+    "all_zero_frac": 0.009697736074967317,
+    "zero_runs": 90,
+    "longest_zero_run_s": 1.516,
+    "clipped_rows": 3,
+    "mean_norm_ms2": 9.922664867788887,
+    "std_per_axis": [
+     0.8074872993065558,
+     1.1328326391765564,
+     0.7160429465182343
+    ]
+   }
+  },
+  "gyro_columns": [
+   "c1gx",
+   "c1gy",
+   "c1gz",
+   "c2gx",
+   "c2gy",
+   "c2gz",
+   "dgx",
+   "dgy",
+   "dgz",
+   "bgx",
+   "bgy",
+   "bgz"
+  ],
+  "labels_seconds": {
+   "marching": 357.4,
+   "walking": 297.4
+  },
+  "label_segments": [
+   [
+    "walking",
+    297.4
+   ],
+   [
+    "marching",
+    357.4
+   ]
+  ],
+  "polar_nonnull_frac": 1.0,
+  "polar_first_valid_s": 0.0,
+  "polar_min": 102.0,
+  "polar_max": 165.0,
+  "polar_mean": 133.15371293479456,
+  "polar_is_integer": true,
+  "polar_value_changes": 477,
+  "polar_change_interval_s": {
+   "median": 0.984,
+   "p10": 0.332,
+   "p90": 2.9560000000000004,
+   "max": 8.598
+  },
+  "polar_abs_step_bpm_median": 1.0
+ },
+ {
+  "file": "data\\raw\\walking_diff_her_stabilization\\walking_diff_her_stabilization.csv",
+  "size_bytes": 61168129,
+  "sha256": "7b74685d0e403cde9e91fdfe150490be258dc3f6e41e7a5814d380cef3d9b4da",
+  "columns": [
+   "t_us",
+   "c1x",
+   "c1y",
+   "c1z",
+   "c2x",
+   "c2y",
+   "c2z",
+   "dx",
+   "dy",
+   "dz",
+   "bx",
+   "by",
+   "bz",
+   "label",
+   "polar_bpm",
+   "pc_time"
+  ],
+  "rows": 536588,
+  "t_us_first": 2907042000.0,
+  "t_us_last": 3980228000.0,
+  "duration_s_from_t_us": 1073.186,
+  "dt_ms_top": {
+   "2.0": 536585,
+   "6.0": 1,
+   "10.0": 1
+  },
+  "n_nonmonotonic": 0,
+  "gaps_gt_10ms": 0,
+  "gap_total_s": 0.0,
+  "largest_gap_s": 0.01,
+  "effective_fs_hz": 499.9944091704514,
+  "pc_time_span_s": 1073.1327998638153,
+  "pc_minus_esp_drift_s": -0.053200136184614166,
+  "sensors": {
+   "chest1": {
+    "nan_rows": 0,
+    "all_zero_rows": 1294,
+    "all_zero_frac": 0.0024115336161077026,
+    "zero_runs": 17,
+    "longest_zero_run_s": 2.43,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 9.947121656990538,
+    "std_per_axis": [
+     0.9074225204257357,
+     0.9034996219760555,
+     0.8341060522425467
+    ]
+   },
+   "chest2": {
+    "nan_rows": 0,
+    "all_zero_rows": 1294,
+    "all_zero_frac": 0.0024115336161077026,
+    "zero_runs": 19,
+    "longest_zero_run_s": 2.43,
+    "clipped_rows": 2,
+    "mean_norm_ms2": 10.10748017429827,
+    "std_per_axis": [
+     0.8610197555860253,
+     0.9669727017634359,
+     0.8018074551620487
+    ]
+   },
+   "device": {
+    "nan_rows": 0,
+    "all_zero_rows": 1293,
+    "all_zero_frac": 0.0024096699888927816,
+    "zero_runs": 17,
+    "longest_zero_run_s": 2.43,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.051179582705183,
+    "std_per_axis": [
+     0.9333646014244497,
+     0.9562130245268471,
+     0.8026819344920437
+    ]
+   },
+   "back": {
+    "nan_rows": 0,
+    "all_zero_rows": 536587,
+    "all_zero_frac": 0.9999981363727851,
+    "zero_runs": 2,
+    "longest_zero_run_s": 687.168,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 8.539286387046637,
+    "std_per_axis": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "gyro_columns": [],
+  "labels_seconds": {
+   "none": 1073.2
+  },
+  "label_segments": [
+   [
+    "none",
+    1073.2
+   ]
+  ],
+  "polar_nonnull_frac": 0.9737526743050534,
+  "polar_first_valid_s": 28.168,
+  "polar_min": 83.0,
+  "polar_max": 123.0,
+  "polar_mean": 101.36368142636229,
+  "polar_is_integer": true,
+  "polar_value_changes": 656,
+  "polar_change_interval_s": {
+   "median": 1.026,
+   "p10": 0.974,
+   "p90": 2.992,
+   "max": 11.468
+  },
+  "polar_abs_step_bpm_median": 1.0
+ },
+ {
+  "file": "data\\raw\\walking_realtime_with_polar\\walking_realtime_with_polar.csv",
+  "size_bytes": 51414990,
+  "sha256": "2d341cd051d8cbd6a4e6731d94b499d63ddd007e6b45191956e4488de831501f",
+  "columns": [
+   "t_us",
+   "c1x",
+   "c1y",
+   "c1z",
+   "c2x",
+   "c2y",
+   "c2z",
+   "dx",
+   "dy",
+   "dz",
+   "bx",
+   "by",
+   "bz",
+   "label",
+   "polar_bpm",
+   "sec"
+  ],
+  "rows": 478604,
+  "t_us_first": 13702000.0,
+  "t_us_last": 8.5532600085533e+17,
+  "duration_s_from_t_us": 1210.25,
+  "dt_ms_top": {
+   "2.0": 478471,
+   "6.0": 46,
+   "8.0": 29,
+   "4.0": 21,
+   "10.0": 11,
+   "14.0": 3
+  },
+  "n_nonmonotonic": 8,
+  "gaps_gt_10ms": 17,
+  "gap_total_s": 1104542158033.042,
+  "largest_gap_s": 855326000000.006,
+  "effective_fs_hz": 395.45796323073745,
+  "sensors": {
+   "chest1": {
+    "nan_rows": 0,
+    "all_zero_rows": 8,
+    "all_zero_frac": 1.6715280273461986e-05,
+    "zero_runs": 8,
+    "longest_zero_run_s": 0.002,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 9.929785076205615,
+    "std_per_axis": [
+     0.8454306182047159,
+     0.2844491655302108,
+     0.5317844303515278
+    ]
+   },
+   "chest2": {
+    "nan_rows": 0,
+    "all_zero_rows": 7,
+    "all_zero_frac": 1.4625870239279236e-05,
+    "zero_runs": 7,
+    "longest_zero_run_s": 0.002,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.050362608053538,
+    "std_per_axis": [
+     0.836970380116741,
+     0.26185203472647006,
+     0.5331488724561622
+    ]
+   },
+   "device": {
+    "nan_rows": 0,
+    "all_zero_rows": 8,
+    "all_zero_frac": 1.6715280273461986e-05,
+    "zero_runs": 8,
+    "longest_zero_run_s": 0.002,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.013041633035025,
+    "std_per_axis": [
+     0.8452940223205169,
+     0.2457270568308312,
+     0.5369375503852097
+    ]
+   },
+   "back": {
+    "nan_rows": 0,
+    "all_zero_rows": 13516,
+    "all_zero_frac": 0.028240466022014025,
+    "zero_runs": 355,
+    "longest_zero_run_s": 5.142,
+    "clipped_rows": 2,
+    "mean_norm_ms2": 9.879706837606035,
+    "std_per_axis": [
+     0.8013187587065979,
+     0.2889990531034792,
+     0.7049780680508596
+    ]
+   }
+  },
+  "gyro_columns": [],
+  "labels_seconds": {
+   "walking": 955.4,
+   "none": 1.8
+  },
+  "label_segments": [
+   [
+    "none",
+    1.8
+   ],
+   [
+    "walking",
+    955.4
+   ]
+  ],
+  "polar_nonnull_frac": 0.9960656409056339,
+  "polar_first_valid_s": 0.0,
+  "polar_min": 83.0,
+  "polar_max": 103.0,
+  "polar_mean": 92.30309971660573,
+  "polar_is_integer": true,
+  "polar_value_changes": 522,
+  "polar_change_interval_s": {
+   "median": 1.0,
+   "p10": 1.0,
+   "p90": 3.0,
+   "max": 8.996
+  },
+  "polar_abs_step_bpm_median": 1.0
+ },
+ {
+  "file": "data\\raw\\walkingBetterStablDiffHear\\walkingBetterStablDiffHear.csv",
+  "size_bytes": 23380290,
+  "sha256": "642d19620865318c94c4b5851766d80d46f76f783f45639d39e9c0560fb0dfe6",
+  "columns": [
+   "t_us",
+   "c1x",
+   "c1y",
+   "c1z",
+   "c2x",
+   "c2y",
+   "c2z",
+   "dx",
+   "dy",
+   "dz",
+   "bx",
+   "by",
+   "bz",
+   "label",
+   "polar_bpm",
+   "pc_time"
+  ],
+  "rows": 206285,
+  "t_us_first": 629744704.0,
+  "t_us_last": 1042316704.0,
+  "duration_s_from_t_us": 412.572,
+  "dt_ms_top": {
+   "2.0": 206283,
+   "6.0": 1
+  },
+  "n_nonmonotonic": 0,
+  "gaps_gt_10ms": 0,
+  "gap_total_s": 0.0,
+  "largest_gap_s": 0.006,
+  "effective_fs_hz": 499.9951523612848,
+  "pc_time_span_s": 412.55039978027344,
+  "pc_minus_esp_drift_s": -0.02160021972656523,
+  "sensors": {
+   "chest1": {
+    "nan_rows": 0,
+    "all_zero_rows": 19,
+    "all_zero_frac": 9.210558208304046e-05,
+    "zero_runs": 1,
+    "longest_zero_run_s": 0.038,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 9.954027031097809,
+    "std_per_axis": [
+     0.8875505771888532,
+     1.1730506604335245,
+     1.0711447240044447
+    ]
+   },
+   "chest2": {
+    "nan_rows": 0,
+    "all_zero_rows": 16,
+    "all_zero_frac": 7.756259543834986e-05,
+    "zero_runs": 1,
+    "longest_zero_run_s": 0.032,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.122104759400155,
+    "std_per_axis": [
+     0.9147655489081621,
+     1.2277720248092956,
+     1.0907811632789104
+    ]
+   },
+   "device": {
+    "nan_rows": 0,
+    "all_zero_rows": 19,
+    "all_zero_frac": 9.210558208304046e-05,
+    "zero_runs": 1,
+    "longest_zero_run_s": 0.038,
+    "clipped_rows": 0,
+    "mean_norm_ms2": 10.079595159007589,
+    "std_per_axis": [
+     1.0257902017713694,
+     1.2162291963473588,
+     1.0845812913301238
+    ]
+   },
+   "back": {
+    "nan_rows": 0,
+    "all_zero_rows": 206285,
+    "all_zero_frac": 1.0,
+    "zero_runs": 1,
+    "longest_zero_run_s": 412.57,
+    "clipped_rows": 0,
+    "mean_norm_ms2": null,
+    "std_per_axis": null
+   }
+  },
+  "gyro_columns": [],
+  "labels_seconds": {
+   "none": 412.6
+  },
+  "label_segments": [
+   [
+    "none",
+    412.6
+   ]
+  ],
+  "polar_nonnull_frac": 0.9478633928787842,
+  "polar_first_valid_s": 21.51,
+  "polar_min": 79.0,
+  "polar_max": 129.0,
+  "polar_mean": 105.91759320820334,
+  "polar_is_integer": true,
+  "polar_value_changes": 227,
+  "polar_change_interval_s": {
+   "median": 1.028,
+   "p10": 0.976,
+   "p90": 3.005,
+   "max": 9.956
+  },
+  "polar_abs_step_bpm_median": 1.0
+ }
+]

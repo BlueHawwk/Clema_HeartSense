@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Research: extracted / derived data (re-created by research/scripts/unpack_data.py and the runners)
+research/data/raw/
+research/data/processed/
+research/models/checkpoints/
+# per-second estimates of every variant (~90 MB) and console logs: re-created by experiments/runners/full_run.py
+research/results/tables/full/frames/
+research/results/tables/full/run_log*.txt
+
+# Live app output (session CSVs and raw streams are personal recordings; add them to data/ deliberately)
+live/sessions/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

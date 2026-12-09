@@ -1,0 +1,19 @@
+DEFAULT v6: new 1.918  old score2 11.94
+random 60/300 43 s best 1.747
+random 120/300 79 s best 1.747
+random 180/300 116 s best 1.747
+random 240/300 155 s best 1.747
+random 300/300 193 s best 1.747
+descent from 99914b932bd3 pass 1: 1.791  272 s
+descent from 99914b932bd3 pass 2: 1.727  356 s
+descent from 48b6526732c1 pass 1: 1.691  412 s
+descent from 48b6526732c1 pass 2: 1.688  467 s
+nested: hold R11 -> 61bc256002ac held MAE 1.93 vs default 1.93
+nested: hold R12 -> 0c3ae017aabc held MAE 6.41 vs default 3.13
+nested: hold R13 -> 0c610d429a1d held MAE 1.26 vs default 1.28
+nested: hold R14 -> 79c7b3213d57 held MAE 1.40 vs default 1.20
+nested: hold R15 -> 66d9aaa688d9 held MAE 2.38 vs default 3.30
+nested: hold R16 -> 0c610d429a1d held MAE 1.24 vs default 1.44
+NESTED estimate (new files): tuned 2.473 / per-act 2.124  vs default 2.074 / 1.918
+tuned - default: +0.398 [-0.307; +1.242]
+BEST full: {'key': '0c610d429a1d', 'obj': 1.6875633337902123, 'new': 1.6875633337902123, 'old_score2': 12.124685534656965, 'new_sitting': 1.0574412532637076, 'new_standing': 2.151624548736462, 'new_walk_fast': 1.4334763948497855, 'new_walking': 2.1077111383108935, 'R11': 1.7865429234338748, 'R12': 3.12, 'R13': 1.264957264957265, 'R14': 1.0574412532637076, 'R15': 2.3914285714285715, 'R16': 1.2448979591836735, 'R05': 3.183157894736842, 'R10': 2.582474226804124, 'cfg': '{"win_rest": 500, "win_move": 500, "pool_rest": "fb", "pool_move": "z+mf", "k_rest": 2, "k_move": 2, "w2": 0.5, "wh": 0.0, "q_smooth": 5, "g_rm": 0.3, "beta_q": 0.0, "cad_pen": 0.5, "cad_tol": 0.1, "beta": 0.7, "sr": 1.5, "sm": 3.0, "mix": 0.03, "psd": 40.0, "dpr": 0.7, "phr": 120.0, "use_prior": 1, "rel_c": 0.35}'}

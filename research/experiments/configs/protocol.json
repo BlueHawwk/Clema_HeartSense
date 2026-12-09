@@ -1,0 +1,7 @@
+{
+ "polar_lag_s": -3.0,
+ "fitted_on": "legacy v3 estimates on DEV sitting/standing (R07,R08), MAE-optimal lag -3 (trusted) / -4 (display)",
+ "note": "estimate at window end t is compared with Polar at t-3 s. Frozen 2026-12-04 before SCT tuning.",
+ "dev": ["R01","R02","R03","R04","R06","R07","R08","R09"],
+ "test_locked": ["R05","R10"]
+}

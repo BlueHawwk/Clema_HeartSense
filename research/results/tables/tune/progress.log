@@ -1,0 +1,58 @@
+14:36:29 DEFAULT (v6) score2 11.94
+14:36:46 random 30/210 done, 22 s, best so far 11.60
+14:37:02 random 60/210 done, 38 s, best so far 10.41
+14:37:18 random 90/210 done, 54 s, best so far 10.41
+14:37:33 random 120/210 done, 69 s, best so far 9.68
+14:37:47 random 150/210 done, 82 s, best so far 9.46
+14:38:01 random 180/210 done, 97 s, best so far 9.46
+14:38:16 random 210/210 done, 112 s, best so far 9.46
+14:38:18 pass 1 param win_rest: best 9.46
+14:38:20 pass 1 param win_move: best 9.46
+14:38:23 pass 1 param pool_rest: best 9.45
+14:38:27 pass 1 param pool_move: best 8.91
+14:38:30 pass 1 param k_rest: best 8.90
+14:38:33 pass 1 param k_move: best 8.90
+14:38:37 pass 1 param w2: best 8.90
+14:38:40 pass 1 param wh: best 8.76
+14:38:43 pass 1 param q_smooth: best 8.73
+14:38:47 pass 1 param g_rm: best 8.73
+14:38:51 pass 1 param beta_q: best 8.73
+14:38:54 pass 1 param cad_pen: best 8.73
+14:38:57 pass 1 param cad_tol: best 8.73
+14:39:00 pass 1 param beta: best 8.73
+14:39:03 pass 1 param sr: best 8.68
+14:39:06 pass 1 param sm: best 8.68
+14:39:09 pass 1 param mix: best 8.68
+14:39:12 pass 1 param psd: best 8.68
+14:39:15 pass 1 param dpr: best 8.68
+14:39:18 pass 1 param phr: best 8.53
+14:39:20 pass 1 param use_prior: best 8.53
+14:39:23 pass 2 param win_rest: best 8.53
+14:39:26 pass 2 param win_move: best 8.53
+14:39:29 pass 2 param pool_rest: best 8.53
+14:39:31 pass 2 param pool_move: best 8.49
+14:39:33 pass 2 param k_rest: best 8.49
+14:39:34 pass 2 param k_move: best 8.49
+14:39:36 pass 2 param w2: best 8.49
+14:39:38 pass 2 param wh: best 8.49
+14:39:40 pass 2 param q_smooth: best 8.49
+14:39:41 pass 2 param g_rm: best 8.40
+14:39:43 pass 2 param beta_q: best 8.40
+14:39:45 pass 2 param cad_pen: best 8.40
+14:39:47 pass 2 param cad_tol: best 8.40
+14:39:49 pass 2 param beta: best 8.40
+14:39:50 pass 2 param sr: best 8.34
+14:39:52 pass 2 param sm: best 8.34
+14:39:54 pass 2 param mix: best 8.34
+14:39:56 pass 2 param psd: best 8.00
+14:39:58 pass 2 param dpr: best 8.00
+14:40:00 pass 2 param phr: best 8.00
+14:40:01 pass 2 param use_prior: best 8.00
+14:40:01 coordinate descent done, best 8.00, 216 s
+14:40:05 nested LODO: day 1 -> 5134c8589bde
+14:40:06 nested LODO: day 2 -> 5134c8589bde
+14:40:07 nested LODO: day 3 -> 5134c8589bde
+14:40:08 nested LODO: day 4 -> 5134c8589bde
+14:40:08 nested LODO: day 6 -> 2fabcfa0556e
+14:40:08 NESTED LODO estimate of tuned procedure: 12.71 {"marching": 10.59, "sitting": 1.94, "stand_sit": 8.89, "standing": 2.12, "walk_fast": 18.32, "walking": 2.53}
+14:40:08 BEST full-DEV: 8.00 {"win_rest": 600, "win_move": 600, "pool_rest": "fb+mf", "pool_move": "c1+mf", "k_rest": 1, "k_move": 1, "w2": 0.5, "wh": 0.0, "q_smooth": 5, "g_rm": 0.5, "beta_q": 0.0, "cad_pen": 0.7, "cad_tol": 0.13, "beta": 1.0, "sr": 1.0, "sm": 4.5, "mix": 0.005, "psd": 15.0, "dpr": 0.7, "phr": 120.0, "use_prior": 1}

@@ -1,0 +1,19 @@
+{
+ "name": "SCT-ACF v4 (person-independent)",
+ "base": "final_sct.json params, beta_move 1.0",
+ "template": {
+  "kind": "generic (mean of other sessions' self-templates)",
+  "lambda": 0.3,
+  "band": [
+   20,
+   60
+  ],
+  "sensors": "z of chest1, chest2, device"
+ },
+ "prior": {
+  "type": "constant 110 bpm + causal self-calibrated offset",
+  "s_p": 25,
+  "d_thr": 0.7
+ },
+ "learned_from_polar": "nothing (template shape is learned without Polar; tracker/penalty constants chosen on DEV)"
+}

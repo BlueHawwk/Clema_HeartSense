@@ -1,0 +1,5 @@
+group,v6,fused,diff,sitting_v6,sitting_fused,standing_v6,standing_fused,walking_v6,walking_fused,marching_v6,marching_fused,walk_fast_v6,walk_fast_fused
+DEV,5.46,4.9,-0.55 [-0.96;-0.21],1.7,1.7,2.01,1.99,2.72,2.66,10.38,9.31,17.1,13.82
+TEST,3.03,2.86,-0.18 [-0.62;+0.21],,,,,2.53,2.81,,,,
+NEW,2.07,1.93,-0.14 [-0.45;+0.08],1.2,1.2,2.71,2.15,2.19,2.19,,,1.56,1.73
+LIVE,4.06,4.2,+0.14 [-0.28;+0.58],,,,,,,,,,

@@ -1,0 +1,25 @@
+import sys
+from pathlib import Path
+import numpy as np, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
+LAB = Path(__file__).resolve().parents[2]; sys.path.insert(0, str(LAB))
+from experiments import sct_lab as X
+from src.methods import spectral_tracker as ST
+from src.methods.crosscancel import precompute_cc
+segs = {s.seg_id: s for s in X.segments()}; pres = {p["seg_id"]: p for p in X.load_pre(10)}
+ids = sys.argv[1:] or ["R04_s1", "R06_s1", "R01_s3", "R07_s1"]
+fig, axs = plt.subplots(len(ids), 2, figsize=(22, 4 * len(ids)), squeeze=False)
+for k, sid in enumerate(ids):
+    s, pre = segs[sid], pres[sid]
+    cc = precompute_cc(s)
+    ch = [i for i, (sn, a) in enumerate(ST.CHANNELS) if a == "z"]
+    raw = np.nanmean(0.5 * pre["A1"][:, [2, 3]][:, :, ch] + 0.5 * np.maximum(pre["A2"][:, [2, 3]][:, :, ch], 0), axis=(1, 2))
+    cy = np.nanmean(0.5 * cc["A1x"] + 0.5 * np.maximum(cc["A2x"], 0), axis=(1, 2))
+    idx = np.clip(((pre["t"] - 3 - s.t[0]) * 500).astype(int), 0, len(s.t) - 1)
+    for j, (F, name) in enumerate(((raw, "raw ACF"), (cy, "cross-sensor cancelled ACF"))):
+        ax = axs[k, j]
+        ax.imshow(F.T, aspect="auto", origin="lower", cmap="magma", vmin=0, vmax=np.nanpercentile(F, 99), extent=[pre["t"][0], pre["t"][-1], 40, 200])
+        ax.plot(pre["t"], s.polar[idx], "c", lw=1.5)
+        hits = np.mean(np.abs(ST.GRID[np.argmax(np.nan_to_num(F, nan=-9), 1)] - s.polar[idx]) <= 5)
+        ax.set_title(f"{sid} {name} argmax within 5 bpm: {hits:.2f}")
+    print(sid, flush=True)
+plt.tight_layout(); out = LAB / "results/plots/proto_cc.png"; plt.savefig(out, dpi=55); print(out)

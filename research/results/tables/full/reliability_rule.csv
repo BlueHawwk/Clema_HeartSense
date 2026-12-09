@@ -1,0 +1,13 @@
+rule,group,share_reliable,mae_reliable,good_among_reliable
+R0 v6,SEL (DEV+NEW),0.657,1.78,0.952
+R0 v6,NEW,0.927,1.63,0.953
+R0 v6,TEST R05+R10,0.642,1.67,0.962
+R0 v6,LIVE R17,0.705,2.38,0.922
+"R1 v6 or stable (stab<=2, conf>=0.2)",SEL (DEV+NEW),0.67,1.84,0.948
+"R1 v6 or stable (stab<=2, conf>=0.2)",NEW,0.928,1.63,0.953
+"R1 v6 or stable (stab<=2, conf>=0.2)",TEST R05+R10,0.684,1.67,0.959
+"R1 v6 or stable (stab<=2, conf>=0.2)",LIVE R17,0.719,2.39,0.922
+R2 logistic (thr 0.65; selection set out-of-fold),SEL (DEV+NEW),0.648,1.81,0.953
+R2 logistic (thr 0.65; selection set out-of-fold),NEW,0.914,1.64,0.956
+R2 logistic (thr 0.65; selection set out-of-fold),TEST R05+R10,0.647,1.55,0.973
+R2 logistic (thr 0.65; selection set out-of-fold),LIVE R17,0.724,2.46,0.915

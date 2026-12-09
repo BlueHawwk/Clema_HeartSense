@@ -1,0 +1,48 @@
+{
+ "name": "SCT-ACF v2 (+ dominance-gated physiological prior)",
+ "chosen_by": "E11 grid on DEV with LOSO-trained prior (cfg s_p=25, d_thr=0.7, beta_move=0.5); nested LOSO could not select it for S06 (only fast-walking session). Frozen 2026-12-04 before the 2nd TEST access.",
+ "win_s": 10,
+ "params": {
+  "rep": "acf",
+  "bands": [
+   2,
+   3
+  ],
+  "axes": [
+   "z"
+  ],
+  "sensors": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "emission": "exp",
+  "beta": 1.0,
+  "sig_rest": 1.5,
+  "sig_move": 3.0,
+  "mix": 0.01,
+  "prior": [
+   90,
+   30
+  ],
+  "w2": 0.5,
+  "wh": 0.3,
+  "cad_pen": 0.7,
+  "cad_tol": 0.1,
+  "cad_mult": [
+   0.5,
+   1.0,
+   2.0
+  ],
+  "cad_mot": 0.3,
+  "mode": "forward",
+  "beta_move": 0.5
+ },
+ "prior": {
+  "model": "ridge on causal EMA motion/cadence features, trained on all DEV",
+  "s_p": 25.0,
+  "d_thr": 0.7,
+  "floor": 0.05
+ }
+}

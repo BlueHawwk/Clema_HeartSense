@@ -1,0 +1,44 @@
+[
+ {
+  "held_out": "S01",
+  "s_p": null,
+  "beta_move": 0.5,
+  "cad_pen": 0.7,
+  "train_score": 6.3383974891274395
+ },
+ {
+  "held_out": "S02",
+  "s_p": null,
+  "beta_move": 0.25,
+  "cad_pen": 0.7,
+  "train_score": 5.381800334919846
+ },
+ {
+  "held_out": "S03",
+  "s_p": null,
+  "beta_move": 0.5,
+  "cad_pen": 0.7,
+  "train_score": 5.815118216230486
+ },
+ {
+  "held_out": "S04",
+  "s_p": null,
+  "beta_move": 0.25,
+  "cad_pen": 0.7,
+  "train_score": 6.836202523019048
+ },
+ {
+  "held_out": "S06",
+  "s_p": null,
+  "beta_move": 0.5,
+  "cad_pen": 0.7,
+  "train_score": 5.98152477090829
+ },
+ {
+  "held_out": "S07",
+  "s_p": null,
+  "beta_move": 0.25,
+  "cad_pen": 0.7,
+  "train_score": 6.268877896466721
+ }
+]

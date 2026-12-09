@@ -1,0 +1,38 @@
+[
+ {
+  "held_out": "S01",
+  "s_p": 15,
+  "d_thr": 0.7,
+  "beta_move": 0.5
+ },
+ {
+  "held_out": "S02",
+  "s_p": 25,
+  "d_thr": 0.7,
+  "beta_move": 0.5
+ },
+ {
+  "held_out": "S03",
+  "s_p": 25,
+  "d_thr": 0.7,
+  "beta_move": 0.5
+ },
+ {
+  "held_out": "S04",
+  "s_p": 40,
+  "d_thr": 0.7,
+  "beta_move": 0.5
+ },
+ {
+  "held_out": "S06",
+  "s_p": null,
+  "d_thr": 0.4,
+  "beta_move": 0.5
+ },
+ {
+  "held_out": "S07",
+  "s_p": null,
+  "d_thr": 0.4,
+  "beta_move": 1.0
+ }
+]

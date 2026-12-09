@@ -1,0 +1,25 @@
+group,rule,state,share_reliable,mae_reliable,mae_unreliable,within5_reliable
+"OLD (R01-R07, back present)",R0 v6,all,0.491,1.88,11.08,0.95
+"OLD (R01-R07, back present)",R0 v6,moving,0.157,3.46,11.5,0.845
+"OLD (R01-R07, back present)",R1 v6 and back agrees (when moving),all,0.414,1.76,9.95,0.959
+"OLD (R01-R07, back present)",R1 v6 and back agrees (when moving),moving,0.018,10.85,10.22,0.352
+"OLD (R01-R07, back present)",R2 v6 or (back agrees and conf>=0.2),all,0.571,3.23,11.01,0.853
+"OLD (R01-R07, back present)",R2 v6 or (back agrees and conf>=0.2),moving,0.294,7.35,11.44,0.558
+NEW (R11-R16),R0 v6,all,0.927,1.63,7.65,0.953
+NEW (R11-R16),R0 v6,moving,0.875,1.64,7.11,0.947
+NEW (R11-R16),R1 v6 and back agrees (when moving),all,0.54,1.85,2.34,0.94
+NEW (R11-R16),R1 v6 and back agrees (when moving),moving,0.177,2.84,2.21,0.851
+NEW (R11-R16),R2 v6 or (back agrees and conf>=0.2),all,0.95,1.77,7.84,0.939
+NEW (R11-R16),R2 v6 or (back agrees and conf>=0.2),moving,0.914,1.86,7.22,0.922
+LIVE (R17),R0 v6,all,0.705,2.38,8.07,0.922
+LIVE (R17),R0 v6,moving,0.66,2.01,7.96,0.932
+LIVE (R17),R1 v6 and back agrees (when moving),all,0.271,3.44,4.29,0.867
+LIVE (R17),R1 v6 and back agrees (when moving),moving,0.105,3.55,4.09,0.8
+LIVE (R17),R2 v6 or (back agrees and conf>=0.2),all,0.79,2.89,8.47,0.864
+LIVE (R17),R2 v6 or (back agrees and conf>=0.2),moving,0.756,2.67,8.26,0.861
+OLD all (R01-R10),R0 v6,all,0.587,1.82,9.98,0.952
+OLD all (R01-R10),R0 v6,moving,0.317,2.26,10.33,0.918
+OLD all (R01-R10),R1 v6 and back agrees (when moving),all,0.534,1.75,9.12,0.957
+OLD all (R01-R10),R1 v6 and back agrees (when moving),moving,0.22,2.15,9.36,0.922
+OLD all (R01-R10),R2 v6 or (back agrees and conf>=0.2),all,0.643,2.65,9.76,0.892
+OLD all (R01-R10),R2 v6 or (back agrees and conf>=0.2),moving,0.412,4.46,10.09,0.76

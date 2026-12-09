@@ -1,0 +1,18 @@
+# Normalise text files to LF in the repository
+*           text=auto
+*.py        text eol=lf
+*.md        text eol=lf
+*.ino       text eol=lf
+*.json      text eol=lf
+*.toml      text eol=lf
+*.txt       text eol=lf
+*.csv       text eol=lf -diff linguist-generated
+SHA256SUMS  text eol=lf
+
+# Binary
+*.zip       binary
+*.npy       binary
+*.png       binary
+*.pdf       binary
+*.gz        binary
+*.pkl       binary

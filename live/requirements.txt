@@ -1,0 +1,6 @@
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+matplotlib>=3.8
+pyserial>=3.5
+bleak>=0.22      # only for --polar (Bluetooth heart-rate strap)

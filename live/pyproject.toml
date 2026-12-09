@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heartsense-live"
+version = "1.1.0"
+description = "Real-time heart rate, steps and activity from a 4-accelerometer vest (ESP32 + LSM6DS3TR-C)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "pandas>=2.1", "matplotlib>=3.8", "pyserial>=3.5"]
+
+[project.optional-dependencies]
+polar = ["bleak>=0.22"]
+
+[tool.setuptools]
+packages = ["heartsense_live"]
+py-modules = ["live_hr", "plot_session"]
+
+[tool.setuptools.package-data]
+heartsense_live = ["scg_template.npy"]
+
+[project.scripts]
+heartsense-live = "live_hr:main"
+heartsense-plot = "plot_session:main"
