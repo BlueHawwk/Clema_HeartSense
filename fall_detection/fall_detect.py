@@ -12,8 +12,8 @@ Pipeline (one trunk sensor, 3 axes):
   STILL  : posture changed -> level-1 event ("possible fall"). Then require inact_s of
            inactivity -> level-2 event ("confirmed fall"). Movement -> stays level 1 only.
 
-Every number in FallConfig is a PLACEHOLDER (literature values; tilt_thr_deg was tuned on KFall) (Ahn 2019: 0.9 g / 47.3 deg/s /
-24.7 deg; KFall: 0.8 g / 25 deg; SisFall: 5 Hz low-pass). They must be re-tuned on recordings from
+Every number in FallConfig is a PLACEHOLDER (literature values, none tuned on our data) (Ahn 2019: 0.9 g / 47.3 deg/s /
+24.7 deg; SisFall: 5 Hz low-pass). They must be re-tuned on recordings from
 our chest/back placement. impact_thr_g only works on a sensor set to +-8 g or +-16 g.
 
 Time base: sample index / sample rate (the rig streams at a fixed 500 Hz).
@@ -39,7 +39,7 @@ class FallConfig:
     impact_thr_g: float = 2.5     # impact peak (needs +-8/16 g sensor)
     require_free_fall: bool = False
     post_wait_s: float = 1.0      # settle time after impact before measuring posture
-    tilt_thr_deg: float = 50.0    # posture change needed (KFall: 40-60 deg is a plateau; 30 gave 5x more false alarms)
+    tilt_thr_deg: float = 50.0    # posture change needed (placeholder; sitting/lying down on a bed gives 35-40 deg, falls end near 90 deg)
     inact_s: float = 2.0          # stillness window for level 2
     inact_std_g: float = 0.08     # combined per-axis std (g) of the 8 Hz vector below this = still
     calm_band_g: float = 0.15     # |norm-1| below this = calm (updates the reference gravity)
