@@ -49,3 +49,22 @@ vest is a guess, only Y matches the rig.
 `build_windows.py` runs a cheap trigger (20 Hz norm crosses 1.6 g) and cuts 3 s windows (1 s before, 2 s after,
 100 Hz, 3 axes, g). It currently reads simulated falls only (`--sim-n 300`). Labels: fall / non-fall / ignored.
 Non-fall windows need a licensed dataset (e.g. SisFall) or our own ADL recordings; `windows_from(x_g, fall_interval)` takes any (N,3) array in g at 100 Hz.
+
+
+## Stage-1 check on public real data - `public_stage1.py`
+
+Raw SisFall (waist, CC BY) and MHEALTH (chest, CC BY 4.0) are not in the repo; point the script at the unpacked folders:
+`python3 public_stage1.py --sisfall <SisFall_dataset> --mhealth <MHEALTHDATASET>` -> `results/public_stage1.txt`.
+It counts stage-1 triggers (20 Hz norm crossing 1.6 / 1.9 / 2.5 g, 1 s refractory) per hour of each activity, and the share of SisFall falls whose peak passes.
+A trigger is a call to stage 2, not an alarm. Stage 1 passes 97-100 % of SisFall falls; running, jogging and jumping trigger about once per second
+(that is the hard negative stage 2 must reject). Waist (SisFall) is not chest: walking gives far more triggers at the waist than on the chest (MHEALTH).
+
+
+## Stage 2 baseline on public data - `build_public_windows.py`, `window_baseline.py`
+
+`build_public_windows.py --sisfall <dir> --mhealth <dir> --sim-n 300` cuts 3 s windows at every stage-1 trigger (1.6 g) from raw SisFall (waist),
+MHEALTH (chest, non-falls only) and simulated falls (back sensor). SisFall has no impact labels: in each fall trial the highest-peak trigger
+is labelled fall, the others are ignored (heuristic). `window_baseline.py windows_public.npz` trains orientation-free features with logistic
+regression and boosted trees on SisFall train subjects and tests on 13 held-out SisFall subjects; output in `results/window_baseline.txt`.
+Findings at stage-1 1.9 g: real-trained model AUC 0.987 (93 % of falls at 1 % false triggers). Sim falls + real ADL with logistic regression
+AUC 0.979 (87 %), but boosted trees on sim falls collapse (36 %) because the sim peaks are not calibrated. Adding sim to real data changes nothing.

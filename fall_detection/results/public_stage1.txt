@@ -1,0 +1,59 @@
+
+SisFall ADL (waist, 2707 trials): stage-1 triggers per hour
+activity                       hours   >=1.6 g/h   >=1.9 g/h   >=2.5 g/h
+D01 walk slow                   1.08       759.1        45.5         0.0
+D02 walk fast                   1.08      2508.9       703.3         6.5
+D03 jog slow                    1.08      3146.4      2947.8      1785.2
+D04 jog fast                    1.02      3229.3      3185.4      2903.5
+D05 stairs slow                 1.32       790.5       211.5        37.1
+D06 stairs fast                 0.82       883.6       814.0       628.5
+D07 sit half chair slow         0.63         4.7         0.0         0.0
+D08 sit half chair fast         0.63       494.2       314.2       102.6
+D09 sit low chair slow          0.62       124.9        60.0        11.4
+D10 sit low chair fast          0.62       437.9       209.2        56.8
+D11 sit, collapse into chair    0.63       313.8       234.5       185.4
+D12 sit, lie slowly, sit        0.63         3.2         1.6         0.0
+D13 sit, lie quickly, sit       0.40       140.0        55.0         7.5
+D14 back to side and back       0.63       210.0        97.9        18.9
+D15 bend knees and up           0.63         1.6         0.0         0.0
+D16 bend (straight legs) and up    0.63         0.0         0.0         0.0
+D17 get in/out of car           1.28        21.9         3.1         0.0
+D18 stumble while walking       0.40       860.1       440.0       222.5
+D19 gentle jump                 0.40       612.5       597.5       535.0
+ALL                            14.53       939.8       633.8       413.7
+
+SisFall falls (waist): fraction of trials whose filtered peak reaches the threshold
+fall type     trials   >=1.6 g   >=1.9 g   >=2.5 g  median peak
+F01              119      1.00      1.00      1.00          5.3
+F02              120      1.00      1.00      1.00          7.7
+F03              120      1.00      1.00      0.98          7.2
+F04              120      1.00      1.00      1.00          6.1
+F05              120      1.00      1.00      1.00          6.6
+F06              120      1.00      1.00      0.98          5.2
+F07              120      1.00      0.99      0.95          5.1
+F08              120      1.00      1.00      0.96          4.7
+F09              120      1.00      0.99      0.98          5.6
+F10              119      1.00      0.98      0.93          4.5
+F11              120      1.00      1.00      0.98          5.1
+F12              120      1.00      1.00      0.99          5.3
+F13              120      1.00      0.96      0.82          3.5
+F14              120      1.00      1.00      0.98          5.3
+F15              120      1.00      1.00      0.96          4.3
+ALL             1798      1.00      0.99      0.97          5.3
+
+MHEALTH (chest, 10 subjects): stage-1 triggers per hour
+activity                       hours   >=1.6 g/h   >=1.9 g/h   >=2.5 g/h
+L01 stand                       0.17         0.0         0.0         0.0
+L02 sit                         0.17         0.0         0.0         0.0
+L03 lie                         0.17         0.0         0.0         0.0
+L04 walk                        0.17       252.0         0.0         0.0
+L05 stairs                      0.17       891.1        41.0         0.0
+L06 waist bend                  0.16        38.2         0.0         0.0
+L07 arm raise                   0.16         0.0         0.0         0.0
+L08 knee bend                   0.16       527.8        79.8         0.0
+L09 cycling                     0.17        41.0         5.9         0.0
+L10 jog                         0.17      3100.6      3094.8      1688.0
+L11 run                         0.17      3235.4      3235.4      2678.6
+L12 jump front-back             0.06      3170.7      3118.5      2526.1
+ALL                             1.91       816.9       671.6       467.0
+(50 Hz interpolated to 100 Hz; segment edges can add a trigger or two)
