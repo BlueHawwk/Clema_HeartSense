@@ -1,0 +1,46 @@
+left out of training and evaluation: ['D13', 'D14']
+windows (stage-1 trigger 1.9 g): train 8877 (falls 1493), test 4117 (falls 596, non-fall 3521)
+held-out AUC (windows that passed stage 1): 0.990
+
+Operating point sweep (threshold from cross-validation on train subjects; applied to held-out subjects)
+ target false rate  stage 2 recall  end-to-end recall  false rate (test)  alarms/h chest  alarms/h waist
+             0.005            0.89               0.89              0.003            14.0             0.4
+             0.010            0.97               0.97              0.009            17.5             4.4
+             0.020            0.98               0.97              0.018            19.3            11.3
+             0.050            0.98               0.98              0.041            29.8            28.1
+
+Chosen operating point: target false rate 1.0% -> logit threshold 0.871
+  falls accepted by stage 2: 97.0% of 596 fall windows; end to end (stage 1 + 2): 578/598 fall trials = 96.7%
+
+False alarms per hour on held-out subjects, by activity (stage 1 wake-ups per hour -> accepted by stage 2 as a fall)
+activity                            hours  wake-ups/h  false alarms/h
+D01 walk slow                        0.36         8.3             0.0
+D02 walk fast                        0.36       744.9             0.0
+D03 jog slow                         0.36      3093.4             5.5
+D04 jog fast                         0.33      3219.1             9.0
+D05 stairs slow                      0.45       296.9             0.0
+D06 stairs fast                      0.26       807.2             0.0
+D08 sit half chair fast              0.22       286.2            27.7
+D09 sit low chair slow               0.20        30.0             5.0
+D10 sit low chair fast               0.20       215.0             5.0
+D11 sit, collapse into chair         0.22       295.4            32.3
+D12 sit, lie slowly, sit             0.22         4.6             0.0
+D17 get in/out of car                0.43         2.4             0.0
+D18 stumble while walking            0.13       495.0             0.0
+D19 gentle jump                      0.13       600.0             0.0
+L05 stairs                           0.05        97.7             0.0
+L08 knee bend                        0.05       186.2             0.0
+L09 cycling                          0.05        19.5             0.0
+L10 jog                              0.05      3126.0            58.6
+L11 run                              0.05      3145.6            58.6
+L12 jump front-back                  0.02      3108.5           234.6
+
+Shipping model (all windows, threshold 0.823 from 5-fold subject-wise cross-validation)
+  impact_peak          mean    3.5154  scale    2.1504  coef   0.9370
+  raw_peak             mean    3.7489  scale    2.6522  coef   1.1131
+  freefall_depth       mean    0.2729  scale    0.2114  coef  -0.3568
+  posture_change_deg   mean   24.2069  scale   31.6831  coef   2.8484
+  motion_after         mean    1.2747  scale    0.8471  coef  -0.0736
+  rest_norm_error      mean    0.2078  scale    0.2183  coef  -0.1639
+  motion_before        mean    1.2660  scale    0.7404  coef  -1.3572
+  intercept -2.6497

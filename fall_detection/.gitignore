@@ -1,2 +1,11 @@
-windows.npz
-windows_public.npz
+__pycache__/
+*.pyc
+# datasets and generated windows (large, licences)
+data/
+windows*.npz
+*.pkl
+# simulation output and local recordings
+sim_out/
+vest_run*
+run*.csv
+*_events.csv

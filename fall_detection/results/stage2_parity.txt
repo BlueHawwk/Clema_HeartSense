@@ -1,0 +1,11 @@
+windows checked: 13082
+  feature impact_peak          max abs diff 5.55e-06   max rel diff 5.14e-07
+  feature raw_peak             max abs diff 5.78e-06   max rel diff 5.30e-07
+  feature freefall_depth       max abs diff 7.93e-07   max rel diff 1.20e-06
+  feature posture_change_deg   max abs diff 1.90e-03   max rel diff 2.85e-02
+  feature motion_after         max abs diff 4.50e-06   max rel diff 4.50e+00
+  feature rest_norm_error      max abs diff 1.70e-06   max rel diff 1.30e-02
+  feature motion_before        max abs diff 1.94e-06   max rel diff 1.94e+00
+  logit max abs diff 1.70e-04
+  decisions that differ (threshold 0.823): 0 of 13082
+  falls accepted: python 0.973   C 0.973

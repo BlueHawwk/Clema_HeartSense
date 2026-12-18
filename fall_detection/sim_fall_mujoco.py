@@ -7,7 +7,7 @@ What it does
   * stands it up for a few seconds, pushes it until it tips over, lets it lie
   * writes each run in the same CSV layout as our own recordings
         t_us,sec,c1x,c1y,c1z,c2x,c2y,c2z,dx,dy,dz,bx,by,bz,label,polar_bpm      (500 Hz, m/s^2)
-    so fall_detect.py / eval_adl.py work on it unchanged.
+    (used by build_windows.py to make the simulated fall windows).
 
 Sensor frame (same as the rig: upright gravity reads about -9.8 on Y)
     chest sensors: X = body right, Y = down, Z = anterior (out of the chest)
@@ -22,7 +22,7 @@ solref) and on how stiff the body is. Until these are tuned against real dummy d
 peaks only to compare conditions (direction, placement), not as absolute thresholds.
 
 Usage
-    python sim_fall_mujoco.py --n 60 --out sim_out --seed 0 --detect
+    python sim_fall_mujoco.py --n 60 --out sim_out --seed 0
 """
 import argparse
 import os
@@ -251,17 +251,11 @@ def main():
     ap.add_argument("--n", type=int, default=30)
     ap.add_argument("--out", default="sim_out")
     ap.add_argument("--seed", type=int, default=0)
-    ap.add_argument("--detect", action="store_true", help="run fall_detect.py on the back sensor")
     ap.add_argument("--no-csv", action="store_true", help="only the summary, no per-run CSV files")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     rng = np.random.default_rng(a.seed)
     rows = []
-    det_ok = [0, 0]  # level1, level2 detected
-    valid = 0
-    if a.detect:
-        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-        from fall_detect import FallConfig, run_recording
     for k in range(a.n):
         arr, meta = simulate(rng)
         name = f"sim_{k:03d}"
@@ -270,16 +264,6 @@ def main():
                             and meta["t_impact_s"] is not None)
         if not a.no_csv:
             write_csv(os.path.join(a.out, name + ".csv"), arr, meta["t_push_s"])
-        if a.detect:
-            ev, _ = run_recording(arr[:, 9:12], FallConfig())
-            l1 = [e for e in ev if e["level"] >= 1]
-            l2 = [e for e in ev if e["level"] >= 2]
-            meta["det_l1"] = len(l1) > 0
-            meta["det_l2"] = len(l2) > 0
-            if meta["fell"]:
-                valid += 1
-                det_ok[0] += meta["det_l1"]
-                det_ok[1] += meta["det_l2"]
         meta["name"] = name
         rows.append(meta)
     import csv
@@ -290,8 +274,6 @@ def main():
         w.writerows(rows)
     fell = sum(r["fell"] for r in rows)
     print(f"{a.n} runs, {fell} ended lying down (tilt > 55 deg)")
-    if a.detect and valid:
-        print(f"detector on back sensor, runs that fell: level 1 {det_ok[0]}/{valid}, level 2 {det_ok[1]}/{valid}")
 
 
 if __name__ == "__main__":

@@ -1,5 +1,6 @@
 numpy
 scipy
 pandas
-openpyxl
 scikit-learn
+pyserial      # record_fall.py
+mujoco        # only for sim_fall_mujoco.py
