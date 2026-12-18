@@ -1,4 +1,4 @@
-# Fall detection for the Clema cooling vest
+# Fall detection for the cooling vest
 
 One accelerometer (LSM6DS3TR-C, +-16 g) on the upper back of the vest, ESP32, 100 Hz. Two stages: a cheap threshold trigger that runs all the time, and a small classifier that
 runs only when the trigger fires. Status: tuned on public data only (SisFall waist, MHEALTH chest, an uncalibrated simulation). **No vest recordings yet** - the next step is a
